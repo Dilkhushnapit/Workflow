@@ -20,4 +20,4 @@ jobs:
           password: ${{ secrets.ANIM_NAUKRI_PASSWORD }}
           profile_id: ${{ secrets.ANIM_PROFILE_ID }}
           resume_path: |-
-            ./resumes/Animesh_Verma.pdf
+            ./resumes/Dilkhush_reusme.pdf
