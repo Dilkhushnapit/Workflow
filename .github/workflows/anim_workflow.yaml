@@ -1,23 +1,23 @@
-name: Update ANIMESH Naukri Resume
+
+name: Update Dilkhush Naukri Resume
 
 on:
   schedule:
-    - cron: '5 14 * * *' # Run daily at midnight :)
+    - cron: '11 14 * * *' # Daily at 7:35 PM IST
   workflow_dispatch:
 
 jobs:
   upload-resume:
     runs-on: naukri-ec2
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Upload resume to Naukri for Profile1
-        # Use ./ format for local actions with act
+      - name: Upload resume to Naukri
         uses: Prateek-Wayne/naukri-resume-action@v1.4.0
         with:
           username: ${{ secrets.ANIM_NAUKRI_EMAIL }}
           password: ${{ secrets.ANIM_NAUKRI_PASSWORD }}
           profile_id: ${{ secrets.ANIM_PROFILE_ID }}
-          resume_path: |-
-            ./resumes/Dilkhush_reusme.pdf
+          resume_path: ./resumes/Dilkhush_reusme.pdf
