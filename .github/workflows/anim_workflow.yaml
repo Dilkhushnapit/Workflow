@@ -8,7 +8,7 @@ on:
 
 jobs:
   upload-resume:
-    runs-on: naukri-ec2
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
