@@ -3,7 +3,7 @@ name: Update Dilkhush Naukri Resume
 
 on:
   schedule:
-    - cron: '42 14 * * *' # Daily at 7:35 PM IST
+    - cron: '10 15 * * *' # Daily at 7:35 PM IST
   workflow_dispatch:
 
 jobs:
