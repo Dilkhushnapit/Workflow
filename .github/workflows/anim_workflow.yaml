@@ -2,7 +2,7 @@ name: Update ANIMESH Naukri Resume
 
 on:
   schedule:
-    - cron: '55 13 * * *' # Run daily at midnight :)
+    - cron: '5 14 * * *' # Run daily at midnight :)
   workflow_dispatch:
 
 jobs:
